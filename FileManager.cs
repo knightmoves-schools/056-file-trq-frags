@@ -3,8 +3,6 @@
 public class FileManager{
 
     public void Create(string fileName){
-        if(!File.Exists(fileName)){
-            File.Create(fileName).Close();
-        }
+        File.WriteAllText(fileName, "file hello");
     }
 }
