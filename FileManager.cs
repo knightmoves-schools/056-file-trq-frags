@@ -3,6 +3,8 @@
 public class FileManager{
 
     public void Create(string fileName){
-        // Add your code here
+        if(!File.Exists(fileName)){
+            File.Create(fileName).Close();
+        }
     }
 }
